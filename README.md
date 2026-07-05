@@ -35,9 +35,7 @@ Madhuri Karnik, Arnav C. Kale, Ishan S. Kadhe, Anushree S. Kendale, **Shreya M. 
 
 <p align="center">
 
-**(Replace the image below with your demo GIF or MP4 once uploaded to GitHub.)**
-
-<img src="results/demo.gif" width="900">
+<img src="results/output_final4.mp4" width="900">
 
 </p>
 
