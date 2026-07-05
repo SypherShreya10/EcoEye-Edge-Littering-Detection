@@ -35,7 +35,7 @@ Madhuri Karnik, Arnav C. Kale, Ishan S. Kadhe, Anushree S. Kendale, **Shreya M. 
 
 <p align="center">
 
-<img src="results/output_final4.mp4" width="900">
+<a href="outputs/output_final4.mp4">▶️ Watch Full Resolution Demo</a>
 
 </p>
 
